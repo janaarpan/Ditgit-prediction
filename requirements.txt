@@ -1,4 +1,5 @@
+onnxruntime
 streamlit
 numpy
 pillow
-tensorflow
+streamit-drawable-canvas
